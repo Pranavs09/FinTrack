@@ -39,7 +39,7 @@ struct DashboardView: View {
             .navigationBarTitleDisplayMode(.large)
             .toolbarBackground(AppTheme.cardBackground.opacity(0.88), for: .navigationBar)
             .toolbarBackground(.visible, for: .navigationBar)
-            .toolbarColorScheme(.dark, for: .navigationBar)
+            .toolbarColorScheme(.light, for: .navigationBar)
             .toolbar {
                 ToolbarItem(placement: .navigationBarTrailing) {
                     Button {
@@ -184,7 +184,7 @@ struct DashboardView: View {
             RoundedRectangle(cornerRadius: 18, style: .continuous)
                 .stroke(AppTheme.cardBorder, lineWidth: 1)
         )
-        .shadow(color: Color.black.opacity(0.28), radius: 14, x: 0, y: 6)
+        .shadow(color: AppTheme.cardShadow, radius: 14, x: 0, y: 6)
     }
     
     // MARK: - Categories List
@@ -319,7 +319,7 @@ struct CategoryCard: View {
             RoundedRectangle(cornerRadius: 16, style: .continuous)
                 .stroke(AppTheme.cardBorder, lineWidth: 1)
         )
-        .shadow(color: Color.black.opacity(0.22), radius: 10, x: 0, y: 4)
+        .shadow(color: AppTheme.cardShadow, radius: 10, x: 0, y: 4)
     }
     
     private func formatCurrency(_ amount: Decimal) -> String {

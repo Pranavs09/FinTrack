@@ -29,7 +29,7 @@ struct FinTrackApp: App {
             ContentView()
                 .modelContainer(container)
                 .tint(AppTheme.accent)
-                .preferredColorScheme(.dark)
+                .preferredColorScheme(.light)
         }
     }
 }

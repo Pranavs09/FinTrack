@@ -33,6 +33,11 @@ struct MainTabView: View {
                     Label("Overview", systemImage: "chart.pie.fill")
                 }
             
+            IncomeCalculatorView()
+                .tabItem {
+                    Label("Calculator", systemImage: "function")
+                }
+            
             SettingsView(modelContext: modelContext)
                 .tabItem {
                     Label("Settings", systemImage: "gearshape.fill")

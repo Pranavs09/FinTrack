@@ -225,7 +225,7 @@ struct EarningsView: View {
             .navigationBarTitleDisplayMode(.large)
             .toolbarBackground(AppTheme.cardBackground.opacity(0.88), for: .navigationBar)
             .toolbarBackground(.visible, for: .navigationBar)
-            .toolbarColorScheme(.dark, for: .navigationBar)
+            .toolbarColorScheme(.light, for: .navigationBar)
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("Cancel") {
